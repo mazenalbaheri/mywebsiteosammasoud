@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>متجر اسامه مسعود</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1 class="logo">متجر اسامه مسعود</h1>
+        <div class="header-actions actions">
+          <input id="search" class="search" type="search" placeholder="ابحث عن منتج..." />
+          <div class="actions-right">
+            <a class="btn outline" href="contact.html">تواصل معنا</a>
+            <span id="userGreeting"></span>
+            <button id="loginBtn" class="btn">تسجيل الدخول</button>
+            <button id="registerBtn" class="btn outline">تسجيل جديد</button>
+            <button id="logoutBtn" class="btn outline hidden">خروج</button>
+            <button id="cartBtn" class="cart-btn">سلة (<span id="cartCount">0</span>)</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Landing / Login view -->
+    <main class="container main-content">
+      <section id="landingAuth" class="landing-auth">
+        <div class="auth-card">
+          <h2>مرحباً بك في متجر الهواتف</h2>
+          <p>سجّل دخولك أو أنشئ حساباً للبدء بالتسوق.</p>
+          <form id="landingLoginForm" class="landing-form">
+            <input id="landingEmail" type="email" placeholder="البريد الإلكتروني" required>
+            <input id="landingPassword" type="password" placeholder="كلمة المرور" required>
+            <button class="btn" id="landingLoginBtn" type="submit">دخول</button>
+          </form>
+          <p class="small">أو <a href="#" id="landingShowRegister">إنشاء حساب جديد</a></p>
+        </div>
+      </section>
+
+      <!-- Store view (hidden until login) -->
+      <section id="storeView" class="hidden">
+        <section class="hero">
+          <h2>تسوّق أفضل الهواتف</h2>
+          <p>منتجات مميزة — اختر هاتفك وشاهد الصور والمواصفات.</p>
+        </section>
+
+        <section>
+          <h3 class="section-title">هواتف مميزة</h3>
+          <div id="products" class="products-grid">
+            <!-- بطاقات المنتجات سيتم إنشاؤها بواسطة JavaScript -->
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>جميع الحقوق محفوظه لدى المهمندس اسامه مسعود</p>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" aria-live="polite"></div>
+
+    <!-- مودال تسجيل الدخول / التسجيل -->
+    <div id="authModal" class="modal hidden">
+      <div class="modal-content">
+        <button class="modal-close" id="closeModal">✕</button>
+        <div class="auth-forms">
+          <form id="loginForm" class="auth-form">
+            <h3>تسجيل الدخول</h3>
+            <label>البريد الإلكتروني
+              <input type="email" id="loginEmail" required>
+            </label>
+            <label>كلمة المرور
+              <input type="password" id="loginPassword" required>
+            </label>
+            <button class="btn" type="submit">دخول</button>
+            <p class="small">لا تملك حساباً؟ <a href="#" id="showRegister">سجل الآن</a></p>
+          </form>
+
+          <form id="registerForm" class="auth-form hidden">
+            <h3>إنشاء حساب</h3>
+            <label>الاسم
+              <input type="text" id="regName" required>
+            </label>
+            <label>البريد الإلكتروني
+              <input type="email" id="regEmail" required>
+            </label>
+            <label>كلمة المرور
+              <input type="password" id="regPassword" required>
+            </label>
+            <button class="btn" type="submit">تسجيل</button>
+            <p class="small">لديك حساب؟ <a href="#" id="showLogin">سجل دخول</a></p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- مودال تفاصيل المنتج -->
+    <div id="productModal" class="modal hidden">
+      <div class="modal-content product-detail">
+        <button class="modal-close" id="closeProductModal">✕</button>
+        <img id="productImage" src="" alt="">
+        <h3 id="productTitle"></h3>
+        <p id="productPrice"></p>
+        <p id="productDesc"></p>
+      </div>
+    </div>
+
+    <script src="js/app.js" defer></script>
+  </body>
+</html>

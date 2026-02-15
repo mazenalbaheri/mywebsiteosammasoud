@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600">
+  <defs>
+    <linearGradient id="g6" x1="0" x2="1">
+      <stop offset="0" stop-color="#06b6d4"/>
+      <stop offset="1" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#f0f9ff" />
+  <rect x="120" y="60" width="560" height="480" rx="44" fill="url(#g6)" opacity="0.98" />
+  <rect x="160" y="110" width="480" height="380" rx="20" fill="#06121a" />
+  <rect x="175" y="125" width="450" height="350" rx="14" fill="url(#g6)" />
+  <circle cx="360" cy="135" r="6" fill="#000" opacity="0.6" />
+  <text x="400" y="360" font-size="34" text-anchor="middle" fill="#fff" font-family="Arial">Huawei Mate</text>
+</svg>

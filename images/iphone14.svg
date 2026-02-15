@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <!-- device body -->
+  <rect x="120" y="60" width="560" height="480" rx="48" fill="url(#g1)" opacity="0.98" />
+  <!-- screen -->
+  <rect x="160" y="100" width="480" height="400" rx="28" fill="#0f172a" />
+  <!-- fake photo area -->
+  <rect x="175" y="115" width="450" height="370" rx="16" fill="url(#g1)" />
+  <!-- camera bump -->
+  <circle cx="260" cy="140" r="8" fill="#111" opacity="0.9" />
+  <circle cx="300" cy="140" r="6" fill="#111" opacity="0.9" />
+  <text x="400" y="370" font-size="36" text-anchor="middle" fill="#fff" font-family="Arial">iPhone 14 Pro</text>
+</svg>
